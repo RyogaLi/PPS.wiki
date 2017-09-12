@@ -9,3 +9,12 @@
 
 2. With new reference file
 ![](https://raw.githubusercontent.com/RyogaLi/PPS/master/plots/gene_count.png)
+
+```
+From the fully aligned genes, take top 3 with highest read depth
+```
+
+
+
+## Variant calling
+1. SNP and INDEL counts
