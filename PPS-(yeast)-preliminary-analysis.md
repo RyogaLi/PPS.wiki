@@ -6,7 +6,7 @@
 
 ## Gene counts in each well after variant calling
 1. With old reference file
-
+![](https://raw.githubusercontent.com/RyogaLi/PPS/master/plots/gene_count_old_ref.png)
 2. With new reference file
 ![](https://raw.githubusercontent.com/RyogaLi/PPS/master/plots/gene_count.png)
 
