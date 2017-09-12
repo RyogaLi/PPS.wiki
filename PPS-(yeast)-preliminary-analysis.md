@@ -8,3 +8,4 @@
 1. With old reference file
 
 2. With new reference file
+![](https://raw.githubusercontent.com/RyogaLi/PPS/master/plots/gene_count.png)
