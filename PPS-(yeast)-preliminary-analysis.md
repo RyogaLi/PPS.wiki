@@ -4,6 +4,10 @@
 3. Alignment rate compare **BLUE: Old; GREEN: New**:
 ![](https://raw.githubusercontent.com/RyogaLi/PPS/master/plots/alignment_rate.png)
 
+```
+?? align the sequences twice to all genes and subset(targeted) genes and get overlapped genes
+```
+
 ## Gene counts in each well after variant calling
 1. With old reference file
 ![](https://raw.githubusercontent.com/RyogaLi/PPS/master/plots/gene_count_old_ref.png)
