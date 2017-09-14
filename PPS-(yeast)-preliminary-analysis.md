@@ -16,7 +16,8 @@
 
 ```
 * From the fully aligned genes, take top 3 with highest read depth
-* Compare the top genes found in both cases
+* create plots for read depth - done, but not intuitive
+* create spreadsheet: file name;gene_1;gene_1_rd;gene_2;gene_2_rd;gene_3;gene_3_rd
 ```
 
 ## Variant calling
