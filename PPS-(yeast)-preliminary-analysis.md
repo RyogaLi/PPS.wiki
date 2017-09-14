@@ -22,3 +22,6 @@
 
 ## Variant calling
 1. SNP and INDEL counts
+```
+? how to represent the data?
+```
