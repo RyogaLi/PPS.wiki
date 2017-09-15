@@ -19,6 +19,6 @@ Combine R1 and R1 for alignment
 
 ## Variant calling
 1. SNP and INDEL counts
+
 ```
-? how to represent the data?
 ```
