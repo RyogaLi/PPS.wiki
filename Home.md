@@ -1,1 +1,1 @@
-Welcome to the PPS wiki!
+[Alternative variant calling method](https://github.com/ekg/freebayes)
