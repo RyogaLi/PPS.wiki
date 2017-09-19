@@ -5,6 +5,10 @@
 ![](https://raw.githubusercontent.com/RyogaLi/PPS/master/plots/alignment_rate.png)
 4. Percent of genes that are found using different alignment rate cut off
 ![](https://raw.githubusercontent.com/RyogaLi/PPS/master/plots/aligned_recovered_plot.png)
+```
+next: plot percent recovered using reference file
+```
+
 
 ## Gene counts in each well after variant calling
 1. With old reference file
@@ -13,7 +17,6 @@
 ![](https://raw.githubusercontent.com/RyogaLi/PPS/master/plots/gene_count.png)
 
 ```
-
 
 ```
 
