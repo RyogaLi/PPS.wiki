@@ -3,10 +3,8 @@
 2. Using new reference file with duplicated sequences removed (if duplicate, select HIP sequences): Total sequences: **7797**
 3. Alignment rate compare **BLUE: Old; GREEN: New**:
 ![](https://raw.githubusercontent.com/RyogaLi/PPS/master/plots/alignment_rate.png)
-
-```
-Combine R1 and R1 for alignment
-```
+4. Percent of genes that are found using different alignment rate cut off
+![](https://raw.githubusercontent.com/RyogaLi/PPS/master/plots/aligned_recovered_plot.png)
 
 ## Gene counts in each well after variant calling
 1. With old reference file
