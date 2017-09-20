@@ -1,3 +1,6 @@
+## Flowchart
+![](https://raw.githubusercontent.com/RyogaLi/PPS/master/plots/flowchart.png)
+
 ## fasta
 1. Using all the sequences (including backbone) as refernece file: most of the reads will align to backbone which result a high mapping rate. `sequences count: 21981`
 2. Using only the targeted sequences and remove duplicated genes: low alignment rate, since reads will only be aligned to ORFs. `sequences count: 7797`
